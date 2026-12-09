@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BerkApp YouTube Publisher — Multi-Channel Upload Utility</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">BA</span>
+        <span>BerkApp YouTube Publisher</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Overview</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <h1>BerkApp YouTube Publisher</h1>
+    <p class="lead">
+      A private desktop command-line utility built by BerkApp for uploading, scheduling,
+      and managing video releases across BerkApp's own YouTube channels via the official
+      YouTube Data API v3.
+    </p>
+
+    <div class="card-grid">
+      <div class="card">
+        <h3>Isolated Channel Profiles</h3>
+        <p>Each owned YouTube channel uses its own local OAuth 2.0 token profile to prevent accidental cross-channel uploads.</p>
+      </div>
+      <div class="card">
+        <h3>Resumable Video Uploads</h3>
+        <p>Uploads long-form videos with titles, descriptions, tags, custom thumbnails, and scheduled publish timestamps.</p>
+      </div>
+      <div class="card">
+        <h3>Local-Only Storage</h3>
+        <p>OAuth credentials and channel metadata stay strictly on the operator's local workstation with zero third-party sharing.</p>
+      </div>
+    </div>
+
+    <h2>Google API Scopes Used</h2>
+    <ul>
+      <li><code>https://www.googleapis.com/auth/youtube.upload</code> — Upload videos, configure video metadata and publish schedules, and set custom thumbnails on authorized channels.</li>
+      <li><code>https://www.googleapis.com/auth/youtube.readonly</code> — Verify the authenticated channel's ID and title before uploading so content is always published to the intended channel.</li>
+    </ul>
+
+    <div class="notice">
+      <p>
+        <strong>YouTube API Services Notice:</strong> BerkApp YouTube Publisher uses YouTube API Services.
+        By using this application, you agree to be bound by the
+        <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>
+        and acknowledge the
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+      </p>
+    </div>
+
+    <h2>Contact</h2>
+    <p>
+      For support, compliance inquiries, or data deletion requests, contact
+      <a href="mailto:yt@berkapp.com">yt@berkapp.com</a>.
+    </p>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 BerkApp</span>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+  </footer>
+</body>
+</html>
